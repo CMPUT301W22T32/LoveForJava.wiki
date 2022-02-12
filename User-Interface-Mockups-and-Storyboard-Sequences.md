@@ -1,2 +1,2 @@
-Welcome to the QRHunter Project wiki!
+This is the user interface part of the project.
 
