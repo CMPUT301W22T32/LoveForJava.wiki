@@ -8,7 +8,7 @@ see the rank (1.5, low)
 **map**
 see the QR code location with score on map (5, high)
 
-**scan **
+**scan**
 scan QR code (4, medium)
 
 **rank list**
