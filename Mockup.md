@@ -1,1 +1,3 @@
-[User_Interface_Mockup.pdf](https://github.com/CMPUT301W22T32/LoveForJava/files/8064362/User_Interface_Mockup.pdf)
+
+<img width="870" alt="Screen_Shot_2022-02-14_at_3 43 56_PM" src="https://user-images.githubusercontent.com/91228828/153959663-8b76a673-f648-495b-b810-fa09bd0d4f40.png">
+
