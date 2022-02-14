@@ -1,1 +1,1 @@
-Welcome to the LoveForJava wiki!
+Welcome to the LoveForJava wiki for QRHunter Project.
