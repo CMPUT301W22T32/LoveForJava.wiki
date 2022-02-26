@@ -17,27 +17,27 @@ All errors that are returned in response will be labeled as "err".
 
 below are a couple of working examples
 
-APIMain APIServer = new APIMain();
-                         // player id↓↓↓
-APIServer.getPlayerInfo("3ou2WaY8MwpJbeesN0UO", new ResponseCallback() {
-    @Override
-    public void onResponse(Map<String, Object> response) {
-         Log.i("login", response +""); // check console to see what response looks like
-         Log.i("login", response.get("success")+""); // this is how you get the success value(true/false)
-         Map<String, Object> data = (Map<String, Object>) response.get("data"); // this is how you access the data(if it's stored as key value pairs)
-         mEmail.setText(data.get("email")+""); // anything that relies on this info must be put inside this function, as the data DNE outside this scope*
-    }
-});
+`APIMain APIServer = new APIMain();`
+                         `// player id↓↓↓`
+`APIServer.getPlayerInfo("3ou2WaY8MwpJbeesN0UO", new ResponseCallback() {`
+    `@Override`
+    `public void onResponse(Map<String, Object> response) {`
+         `Log.i("login", response +""); // check console to see what response looks like`
+         `Log.i("login", response.get("success")+""); // this is how you get the success value(true/false)`
+         `Map<String, Object> data = (Map<String, Object>) response.get("data"); // this is how you access the data(if it's stored as key value pairs)`
+         `mEmail.setText(data.get("email")+""); // anything that relies on this info must be put inside this function, as the data DNE outside this scope*`
+    `}`
+`});`
 * technically the data does "exist" outside of the onResponse function, however if you init a var outside of onResponse, set the value of that var inside, and then later try to access that value it will still apear as uninitialized because the callback is being called after the async proccess from firebase has ended, meaning that in that time your code has already finished running and the values that were fetched will not have been present during that runtime
 
-APIMain APIServer = new APIMain();
-APIServer.getQRcode(code_id, new ResponseCallback() {
-    @Override
-    public void onResponse(Map<String, Object> response) {
-         Log.i("login", response +""); // check console to see what response looks like
-         QRcode code = (QRcode) response.get("QRcode_obj"); // this is how you access the data(if it's stored as key value pairs)
-         mEmail.setText(data.get("email")+""); // anything that relies on this info must be put inside this function, as the data DNE outside this scope*
-    }
-});
+`APIMain APIServer = new APIMain();`
+`APIServer.getQRcode(code_id, new ResponseCallback() {`
+    `@Override`
+    `public void onResponse(Map<String, Object> response) {`
+         `Log.i("login", response +""); // check console to see what response looks like`
+         `QRcode code = (QRcode) response.get("QRcode_obj"); // this is how you access the data(if it's stored as key value pairs)`
+         `mEmail.setText(data.get("email")+""); // anything that relies on this info must be put inside this function, as the data DNE outside this scope*`
+    `}`
+`});`
 
 I know this seems like a strange setup, but it's the best way to deal with async functions in java without having to deal with multithreading(which I'm not even sure would work for this case), but if anyone has a better idea/way to deal with this then PLEASE let me know
